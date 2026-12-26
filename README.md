@@ -41,3 +41,7 @@ rules/example/example.list
 - 每行只放一条规则。
 - 域名使用小写字母，不包含协议和路径。
 - 同一文件中不要添加重复规则。
+
+## 许可
+
+本仓库的原创规则和文档采用 [MITNC-1.1](LICENSE) 许可，`rules/crypto/` 目录除外。Crypto 规则采用 [GPL-2.0](rules/crypto/LICENSE)，来源及署名见[第三方声明](rules/crypto/THIRD-PARTY-NOTICES.md)。
