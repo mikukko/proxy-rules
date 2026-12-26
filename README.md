@@ -1,5 +1,7 @@
 # Proxy Rules
 
+[![License: MITNC-1.1](https://img.shields.io/badge/License-MITNC--1.1-red.svg)](https://github.com/the-shop/mitnc/blob/v1.1/LICENSE)
+
 个人维护的代理分流规则列表。
 
 ## 规则列表
